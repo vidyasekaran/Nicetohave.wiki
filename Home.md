@@ -8,3 +8,4 @@ Welcome to the Nicetohave wiki!
 4.In-depth knowledge of a few but familiarity with: UI Frameworks such as NodeJS, AngularJS etc
 
 http://www.learndatasci.com/best-data-science-online-courses/
+https://towardsdatascience.com/how-to-choose-effective-moocs-for-machine-learning-and-data-science-8681700ed83f
