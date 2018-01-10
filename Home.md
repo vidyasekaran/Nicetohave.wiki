@@ -15,3 +15,4 @@ https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses
 
 https://www.quora.com/What-are-the-best-online-data-science-courses
 http://observer.com/2017/06/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews/
+https://www.class-central.com/
