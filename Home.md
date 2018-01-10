@@ -14,4 +14,4 @@ To choose datascience course.
 https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e
 
 https://www.quora.com/What-are-the-best-online-data-science-courses
-
+http://observer.com/2017/06/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews/
