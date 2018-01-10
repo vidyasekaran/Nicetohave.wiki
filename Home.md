@@ -13,3 +13,5 @@ https://towardsdatascience.com/how-to-choose-effective-moocs-for-machine-learnin
 To choose datascience course.
 https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e
 
+https://www.quora.com/What-are-the-best-online-data-science-courses
+
