@@ -9,3 +9,7 @@ Welcome to the Nicetohave wiki!
 
 http://www.learndatasci.com/best-data-science-online-courses/
 https://towardsdatascience.com/how-to-choose-effective-moocs-for-machine-learning-and-data-science-8681700ed83f
+
+To choose datascience course.
+https://medium.freecodecamp.org/i-ranked-all-the-best-data-science-intro-courses-based-on-thousands-of-data-points-db5dc7e3eb8e
+
