@@ -17,3 +17,8 @@ https://www.quora.com/What-are-the-best-online-data-science-courses
 http://observer.com/2017/06/the-best-data-science-courses-on-the-internet-ranked-by-your-reviews/
 https://www.class-central.com/
 https://elitedatascience.com/learn-math-for-data-science
+
+
+===
+
+https://www.businessinsider.in/this-is-quickly-becoming-meaningful-magazine-giant-hearst-is-going-all-in-on-amazons-alexa/articleshow/62419164.cms
